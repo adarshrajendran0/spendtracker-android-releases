@@ -1,9 +1,9 @@
 {
-  "title": "SpendTracker 0.3.0 is out",
+  "title": "SpendTracker 1.0.0 is out",
   "body": "Tap Update to see what is new and install it.",
   "action": "update",
   "appIds": [
     "app.spend3tracker"
   ],
-  "maxVersion": 299
+  "maxVersion": 9999
 }
